@@ -1,0 +1,25 @@
+# Private 3D scans, photos, and personal measurements (NEVER commit!)
+scans/
+private/
+*.obj
+*.mtl
+*.ply
+*.usdz
+*.glb
+*.gltf
+*.las
+*.laz
+*.e57
+
+# Keep exported printable STLs/3MFs only under exports/
+*.stl
+!exports/*.stl
+*.3mf
+!exports/*.3mf
+*.gcode
+
+# Python & IDE
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
