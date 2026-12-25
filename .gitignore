@@ -18,6 +18,11 @@ private/
 !exports/*.3mf
 *.gcode
 
+# SolidCraft lock & backup files
+*.sc.lock
+*.sc.bak
+.~*
+
 # Python & IDE
 .venv/
 __pycache__/
